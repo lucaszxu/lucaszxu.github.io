@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lucas Xu | Electrical &amp; Computer Engineering</title>
+  <meta name="description" content="Lucas Xu, Duke ECE student. PCB design, embedded systems, and power electronics projects.">
+  <style>
+    :root {
+      --navy: #012169;      /* Duke navy (header band, section titles) */
+      --on-navy: #ffffff;   /* text on the navy header */
+      --on-navy-muted: #c9d3ea;
+      --page: #f6f3ec;      /* warm off-white page background */
+      --card: #ffffff;
+      --text: #1d1d1f;
+      --muted: #5f6368;
+      --line: #e3ded2;
+      --accent: #00539b;    /* Duke royal blue */
+      --tag-bg: #eef3f9;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--page);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+    /* Navy header band (full width) */
+    header { background: var(--navy); color: var(--on-navy); padding: 72px 0 56px; }
+    .header-row { display: flex; align-items: center; justify-content: space-between; gap: 40px; }
+    .intro { flex: 1; }
+    .headshot {
+      width: 190px;
+      height: 230px;
+      flex-shrink: 0;
+      border-radius: 16px;
+      object-fit: cover;
+      border: 3px solid rgba(255,255,255,0.85);
+    }
+    h1 { font-size: 40px; font-weight: 700; letter-spacing: -0.5px; }
+    .subtitle { font-size: 18px; color: var(--on-navy-muted); margin-top: 4px; }
+    .about { margin-top: 20px; max-width: 680px; }
+    .links { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 10px; }
+    .links a {
+      border: 1px solid rgba(255,255,255,0.4);
+      background: transparent;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      color: var(--on-navy);
+    }
+    .links a:hover { background: #ffffff; color: var(--navy); text-decoration: none; }
+
+    /* Light page below */
+    section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    h2 { font-size: 24px; font-weight: 700; margin-bottom: 24px; color: var(--navy); }
+
+    .grid { display: flex; flex-direction: column; gap: 24px; }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      gap: 4px;
+      padding: 14px;
+      box-shadow: 0 1px 3px rgba(1, 33, 105, 0.06);
+    }
+    /* Image column: same width on every card, so text always starts at the same spot.
+       Images are never cropped; height follows the image's shape (capped), so cards stay compact. */
+    .card > img, .card-media { width: 32%; flex-shrink: 0; }
+    .card > img { height: auto; max-height: 210px; object-fit: contain; border-radius: 8px; }
+    /* Two images side by side in the same column (Motorsports) */
+    .card-media { display: flex; gap: 8px; align-items: center; }
+    .card-media img { width: calc(50% - 4px); height: auto; max-height: 160px; object-fit: contain; border-radius: 8px; }
+    .card-body { padding: 6px 12px 6px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; min-width: 0; }
+    .card h3 { font-size: 18px; font-weight: 650; color: var(--navy); }
+    .meta { font-size: 13px; color: var(--muted); }
+    .card p { font-size: 15px; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+    .tag {
+      font-size: 12px;
+      background: var(--tag-bg);
+      color: var(--accent);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+    .card-links { display: flex; gap: 14px; font-size: 14px; font-weight: 600; }
+
+    footer { padding: 32px 0 48px; font-size: 13px; color: var(--muted); }
+
+    @media (max-width: 700px) {
+      header { padding: 48px 0 40px; }
+      .header-row { flex-direction: column; align-items: flex-start; gap: 24px; }
+      .headshot { order: -1; width: 130px; height: 157px; }
+      .card { flex-direction: column; align-items: stretch; }
+      .card > img, .card-media { width: 100%; }
+      .card > img { max-height: 260px; }
+      .card-body { padding: 14px 4px 4px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="wrap">
+      <div class="header-row">
+        <div class="intro">
+          <h1>Lucas Xu</h1>
+          <p class="subtitle">Electrical &amp; Computer Engineering · Duke University · Class of 2030</p>
+          <!-- EDIT: your intro -->
+          <p class="about">
+            Hi! I'm interested in designing hardware: PCBs, embedded systems, and power electronics.
+            I'm gaining hands-on experience through personal projects and the electrical subteam of Duke Motorsports (Formula SAE),
+            and I'm looking for electrical / hardware engineering internships. Here's some of my work so far.
+          </p>
+          <div class="links">
+            <a href="resume.pdf">Resume</a>
+            <a href="https://github.com/lucaszxu">GitHub</a>
+            <a href="https://www.linkedin.com/in/lucas-z-xu">LinkedIn</a>
+            <a href="mailto:lucas.xu@duke.edu">lucas.xu@duke.edu</a>
+          </div>
+        </div>
+        <!-- PHOTO: images/headshot.jpg (portrait photo, shown as a rounded rectangle) -->
+        <img class="headshot" src="images/headshot.jpg" alt="Photo of Lucas Xu" onerror="this.style.display='none'">
+      </div>
+    </div>
+  </header>
+
+  <div class="wrap">
+
+    <section>
+      <h2>Projects</h2>
+      <div class="grid">
+
+        <!-- ===== PROJECT: Weather station ===== -->
+        <article class="card">
+          <!-- PHOTO: images/weather-station.png -->
+          <img src="images/weather-station.png" alt="Weather station PCB" onerror="this.style.display='none'">
+          <div class="card-body">
+            <h3>ML Rain-Forecasting Weather Station</h3>
+            <p class="meta">Personal project · Nov 2026 – present</p>
+            <!-- EDIT: description -->
+            <p>Designed a custom 2-layer PCB in Altium with an ESP32-S3 sensor node and I2C BME280 environmental sensor to predict rain six hours ahead. Currently building a gradient boosting model in scikit-learn that will be exported to C to run on the board.</p>
+            <div class="tags">
+              <span class="tag">Altium</span><span class="tag">ESP32-S3</span><span class="tag">I2C</span><span class="tag">C++</span><span class="tag">scikit-learn</span>
+            </div>
+            <div class="card-links"><a href="https://github.com/lucaszxu/esp32-rain-predictor">GitHub →</a></div>
+          </div>
+        </article>
+
+        <!-- ===== PROJECT: Boost converter ===== -->
+        <article class="card">
+          <!-- PHOTO: images/boost-converter.png -->
+          <img src="images/boost-converter.png" alt="Boost converter PCB" onerror="this.style.display='none'">
+          <div class="card-body">
+            <h3>5V → 12V Boost Converter</h3>
+            <p class="meta">Personal project · Dec 2026</p>
+            <!-- EDIT: description -->
+            <p>Designed a 5V-to-12V boost converter around the TI TPS61040 on a 2-layer PCB in Altium. Sized the components from the datasheet's equations and laid out the board from scratch to minimize switching noise.</p>
+            <div class="tags">
+              <span class="tag">Altium</span><span class="tag">Power electronics</span><span class="tag">PCB layout</span>
+            </div>
+            <div class="card-links"><a href="https://github.com/lucaszxu/boost-5v-12v">GitHub →</a></div>
+          </div>
+        </article>
+
+        <!-- ===== PROJECT: Duke Motorsports ===== -->
+        <article class="card">
+          <!-- PHOTOS: images/fsae-car-harness.jpeg (left), images/fsae-dyno-harness.png (right) -->
+          <div class="card-media">
+            <img src="images/fsae-car-harness.jpeg" alt="Wiring harness on the car" onerror="this.style.display='none'">
+            <img src="images/fsae-dyno-harness.png" alt="RapidHarness design of the dynamometer harness" onerror="this.style.display='none'">
+          </div>
+          <div class="card-body">
+            <h3>Duke Motorsports (Formula SAE)</h3>
+            <p class="meta">Electrical subsystem · Sep 2026 – present</p>
+            <!-- EDIT: description -->
+            <p>Designing the wiring harness for the team's dynamometer. Built and tested connectors on the car's main harness for about 10 sensors and actuators and helped wire CAN bus.</p>
+            <div class="tags">
+              <span class="tag">Wire harnessing</span><span class="tag">RapidHarness</span><span class="tag">Deutsch DTM</span><span class="tag">CAN bus</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== PROJECT: Wind tunnel ===== -->
+        <article class="card">
+          <!-- PHOTO: images/wind-tunnel.png -->
+          <img src="images/wind-tunnel.png" alt="Wind tunnel" onerror="this.style.display='none'">
+          <div class="card-body">
+            <h3>Wind Tunnel: Targeted Heating of Airfoils</h3>
+            <p class="meta">Synopsys Championship · Honorable Mention &amp; IEEE Special Award · Dec 2024 – Mar 2025</p>
+            <!-- EDIT: description -->
+            <p>Built a 10-ft wind tunnel with a dual-Arduino data acquisition system to study how heating the upper surface of an airfoil changes its aerodynamics. Found that heating improved lift-to-drag by up to 18.5%, but the effect depended on the airfoil's shape.</p>
+            <div class="tags">
+              <span class="tag">Arduino</span><span class="tag">Load cells</span><span class="tag">Data acquisition</span><span class="tag">Aerodynamics</span><span class="tag">Experimental design</span>
+            </div>
+            <div class="card-links"><a href="wind-tunnel-poster.pdf">Poster →</a></div>
+          </div>
+        </article>
+
+        <!-- ===== PROJECT: Music gloves ===== -->
+        <article class="card">
+          <!-- PHOTO: images/music-gloves.png -->
+          <img src="images/music-gloves.png" alt="Sensor-based music gloves" onerror="this.style.display='none'">
+          <div class="card-body">
+            <h3>Sensor-Based Music Gloves</h3>
+            <p class="meta">Personal project · Jun – Sep 2025</p>
+            <!-- EDIT: description -->
+            <p>Designed and prototyped wearable gloves that turn hand gestures into music, controlling pitch and rhythm. Used motion sensors and wireless radios to send gesture data from the gloves to a speaker.</p>
+            <div class="tags">
+              <span class="tag">Arduino</span><span class="tag">IMU</span><span class="tag">I2C</span><span class="tag">SPI</span><span class="tag">nRF24L01+</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ===== PROJECT: Cell transfection device ===== -->
+        <article class="card">
+          <!-- PHOTO: images/transfection.png -->
+          <img src="images/transfection.png" alt="Automated cell transfection device" onerror="this.style.display='none'">
+          <div class="card-body">
+            <h3>Automated Cell Transfection Device</h3>
+            <p class="meta">EGR 101 client project, Acharya Lab · Sep – Nov 2026</p>
+            <!-- EDIT: description -->
+            <p>Worked with a team to develop a device that automatically adds enhancers to shaking cell cultures while keeping them sterile. Designed the autoclavable reservoir and dispensing parts in Onshape and wired the motor.</p>
+            <div class="tags">
+              <span class="tag">Onshape</span><span class="tag">Prototyping</span><span class="tag">Soldering</span>
+            </div>
+            <div class="card-links"><a href="transfection-poster.pdf">Poster →</a></div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <section>
+      <h2>Research</h2>
+      <div class="grid">
+
+        <!-- ===== RESEARCH: UIUC ===== -->
+        <article class="card">
+          <!-- PHOTO (optional): images/uiuc-research.png -->
+          <img src="images/uiuc-research.png" alt="Simulation results" onerror="this.style.display='none'">
+          <div class="card-body">
+            <h3>Path-Cost Distributions for Advanced Air Mobility</h3>
+            <p class="meta">Salapaka Lab, UIUC Mechanical Science &amp; Engineering (Remote) · Jun – Sep 2025</p>
+            <!-- EDIT: description -->
+            <p>Built Python simulations to study how travel costs are distributed for Advanced Air Mobility route planning. Found that costs become normally distributed over long routes and split into separate peaks when facilities are clustered, and presented the results to the lab.</p>
+            <div class="tags">
+              <span class="tag">Python</span><span class="tag">Markov processes</span><span class="tag">Simulation</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <footer>
+      © 2026 Lucas Xu
+    </footer>
+
+  </div>
+</body>
+</html>
